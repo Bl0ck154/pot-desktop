@@ -111,6 +111,7 @@ More Services see [Plugin System](#plugin-system)
     -   [x] [Apple Vision Framework](https://developer.apple.com/documentation/vision/recognizing_text_in_images) on MacOS
     -   [x] [Tesseract OCR](https://github.com/tesseract-ocr) on Linux
 -   [x] [Tesseract.js](https://tesseract.projectnaptha.com/) (Offline)
+-   [x] [Tesseract Fast](plugins/tesseract-fast/) (Windows, offline multilingual OCR plugin)
 -   [x] [Baidu](https://ai.baidu.com/tech/ocr/general)
 -   [x] [Tencent](https://cloud.tencent.com/product/ocr-catalog)
 -   [x] [Volcengine](https://www.volcengine.com/product/OCR)

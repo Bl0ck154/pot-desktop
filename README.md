@@ -111,6 +111,7 @@
     -   [x] [Apple Vision Framework](https://developer.apple.com/documentation/vision/recognizing_text_in_images) on MacOS
     -   [x] [Tesseract OCR](https://github.com/tesseract-ocr) on Linux
 -   [x] [Tesseract.js](https://tesseract.projectnaptha.com/) (离线)
+-   [x] [Tesseract Fast](plugins/tesseract-fast/) (Windows 本地多语言 OCR 插件)
 -   [x] [百度](https://ai.baidu.com/tech/ocr/general)
 -   [x] [腾讯](https://cloud.tencent.com/product/ocr-catalog)
 -   [x] [火山](https://www.volcengine.com/product/OCR)

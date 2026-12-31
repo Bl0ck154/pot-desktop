@@ -1,0 +1,78 @@
+{
+  "id": "plugin.bl0ck.tesseract-fast",
+  "plugin_type": "recognize",
+  "icon": "scan.svg",
+  "display": "Tesseract Fast",
+  "homepage": "https://github.com/Bl0ck154/pot-desktop/tree/master/plugins/tesseract-fast",
+  "needs": [
+    {
+      "key": "profile",
+      "display": "Auto mode",
+      "type": "select",
+      "default": "auto",
+      "options": {
+        "auto": "Multilingual",
+        "europe": "Latin + Cyrillic",
+        "east": "Chinese, Japanese, Korean",
+        "south": "Middle East, India, Greek",
+        "asia": "Thai, Khmer, Tamil, Bengali",
+        "custom": "Custom languages"
+      }
+    },
+    {
+      "key": "languages",
+      "display": "Custom codes (+)",
+      "type": "input",
+      "default": "eng+ukr+lit"
+    },
+    {
+      "key": "layout",
+      "display": "Page layout",
+      "type": "select",
+      "default": "6",
+      "options": {
+        "3": "Automatic",
+        "6": "Text block",
+        "7": "Single line",
+        "11": "Scattered text"
+      }
+    }
+  ],
+  "language": {
+    "auto": "auto",
+    "zh_cn": "chi_sim",
+    "zh_tw": "chi_tra",
+    "mn_mo": "auto",
+    "en": "eng",
+    "ja": "jpn",
+    "ko": "kor",
+    "fr": "Latin",
+    "es": "Latin",
+    "ru": "Cyrillic",
+    "de": "Latin",
+    "it": "Latin",
+    "tr": "Latin",
+    "pt_pt": "Latin",
+    "pt_br": "Latin",
+    "vi": "Latin",
+    "id": "Latin",
+    "th": "tha",
+    "ms": "Latin",
+    "ar": "ara",
+    "hi": "hin",
+    "km": "khm",
+    "mn_cy": "Cyrillic",
+    "nb_no": "Latin",
+    "nn_no": "Latin",
+    "fa": "fas",
+    "sv": "Latin",
+    "pl": "Latin",
+    "nl": "Latin",
+    "uk": "ukr",
+    "he": "heb",
+    "lt": "lit",
+    "el": "ell",
+    "ta": "tam",
+    "bn": "ben"
+  }
+}
